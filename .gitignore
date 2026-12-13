@@ -1,0 +1,13 @@
+
+*.pem
+.env
+*.tar.gz
+__pycache__/
+*.pyc
+
+logs/
+manifests/
+processed/
+rejected/
+duplicates/
+conflicts/
