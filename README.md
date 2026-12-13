@@ -91,6 +91,21 @@ Place CSV files in the `incoming/` directory for processing.
 - Implementing file validation and duplicate detection.
 - Handling failures and maintaining execution logs.
 
+
+## AWS Implementation Screenshots
+
+### 1. Successful S3 Dataset Uploads
+
+The following screenshot shows CSV datasets successfully uploaded to the Amazon S3 bucket under `raw/ingestion/`.
+
+![Successful S3 uploads](docs/images/s3-successful-uploads.webp)
+
+### 2. EC2 Instance
+
+The EC2 instance used to execute the automated ingestion pipeline. The instance was stopped after completion of the lab to avoid unnecessary compute charges.
+
+![EC2 instance stopped](docs/images/ec2-instance-stopped.webp)
+
 ## Author
 
 **Pranjal Singh**
